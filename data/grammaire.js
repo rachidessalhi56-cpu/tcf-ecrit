@@ -1,0 +1,135 @@
+/* Exercices de grammaire – originaux, centrés sur les erreurs fréquentes à l'écrit du TCF.
+   Format d'une question : { q: "phrase avec ___", o: [choix], r: index de la bonne réponse, fr: "explication", ar: "شرح" } */
+
+window.THEMES = [
+  { id: "accords", titre: { fr: "Accords et participe passé", ar: "التطابق واسم المفعول" },
+    rappel: { fr: "Avec être, le participe passé s'accorde avec le sujet. Avec avoir, il s'accorde seulement avec le COD placé avant le verbe. Quand le masculin et le féminin sont mélangés, on accorde au masculin pluriel.",
+              ar: "مع être كيتطابق اسم المفعول مع الفاعل. مع avoir كيتطابق غير مع المفعول به المباشر (COD) إلا جا قبل الفعل. إلا تخلط المذكر والمؤنث كنستعملو المذكر الجمع." },
+    q: [
+      { q: "Mes amies sont ___ hier soir.", o: ["arrivé", "arrivés", "arrivées", "arrivée"], r: 2, fr: "Verbe être : accord avec le sujet « mes amies » (féminin pluriel).", ar: "الفعل être: التطابق مع الفاعل mes amies (مؤنث جمع)." },
+      { q: "Les lettres que j'ai ___ sont sur la table.", o: ["écrit", "écrits", "écrites", "écrite"], r: 2, fr: "Avoir + COD placé avant (« que » = les lettres) : accord au féminin pluriel.", ar: "avoir + مفعول به قبل الفعل (que = les lettres): التطابق مؤنث جمع." },
+      { q: "Nous avons ___ nos devoirs.", o: ["fini", "finis", "finies", "finit"], r: 0, fr: "Avoir + COD placé après le verbe : pas d'accord.", ar: "avoir والمفعول به جا من بعد: ما كاينش تطابق." },
+      { q: "Elle s'est ___ les mains.", o: ["lavé", "lavée", "lavées", "lavés"], r: 0, fr: "Le COD « les mains » est après le verbe : pas d'accord.", ar: "المفعول به les mains جا من بعد الفعل: بلا تطابق." },
+      { q: "Elle s'est ___ tôt ce matin.", o: ["levé", "levée", "levés", "levées"], r: 1, fr: "Verbe pronominal sans autre COD : accord avec le sujet « elle ».", ar: "فعل pronominal بلا مفعول آخر: التطابق مع الفاعل elle." },
+      { q: "Ces chaussures sont très ___.", o: ["cher", "chère", "chers", "chères"], r: 3, fr: "L'adjectif s'accorde avec « chaussures » : féminin pluriel.", ar: "الصفة كتطابق مع chaussures: مؤنث جمع." },
+      { q: "Le directeur et sa secrétaire sont ___.", o: ["parti", "partie", "partis", "parties"], r: 2, fr: "Masculin + féminin = masculin pluriel.", ar: "مذكر + مؤنث = مذكر جمع." },
+      { q: "Quelles villes avez-vous ___ ?", o: ["visité", "visités", "visitée", "visitées"], r: 3, fr: "Le COD « quelles villes » est placé avant : accord au féminin pluriel.", ar: "المفعول به quelles villes جا قبل الفعل: مؤنث جمع." }
+    ] },
+  { id: "temps", titre: { fr: "Passé composé ou imparfait", ar: "Passé composé ولا imparfait" },
+    rappel: { fr: "Passé composé : action ponctuelle, terminée, qui fait avancer le récit. Imparfait : description, habitude, action en cours interrompue par une autre.",
+              ar: "Passé composé: حدث وقع وسالا فلحظة محددة. Imparfait: الوصف، العادة، أو حدث كان جاري وتقاطع مع حدث آخر." },
+    q: [
+      { q: "Quand j'étais petit, je ___ au football tous les samedis.", o: ["ai joué", "jouais", "jouerai", "joue"], r: 1, fr: "Habitude dans le passé : imparfait.", ar: "عادة فالماضي: imparfait." },
+      { q: "Hier, il ___ à 7 heures.", o: ["se levait", "s'est levé", "se lève", "se lèvera"], r: 1, fr: "Action ponctuelle et datée : passé composé.", ar: "حدث وقع مرة وفوقت محدد: passé composé." },
+      { q: "Je regardais la télévision quand le téléphone ___.", o: ["sonnait", "a sonné", "sonne", "sonnera"], r: 1, fr: "Action soudaine qui interrompt une action en cours : passé composé.", ar: "حدث مفاجئ قطع حدث كان جاري: passé composé." },
+      { q: "Il ___ beau et les enfants jouaient dans le parc.", o: ["a fait", "faisait", "fera", "fait"], r: 1, fr: "Description du décor : imparfait.", ar: "وصف الجو والمكان: imparfait." },
+      { q: "L'année dernière, nous ___ en Espagne pendant deux semaines.", o: ["allions", "sommes allés", "allons", "irons"], r: 1, fr: "Action terminée avec une durée limitée : passé composé.", ar: "حدث سالا ومدتو محددة: passé composé." },
+      { q: "Pendant que je ___, mon frère préparait le dîner.", o: ["travaillais", "ai travaillé", "travaille", "travaillerai"], r: 0, fr: "Deux actions simultanées en cours : imparfait.", ar: "جوج أحداث جاريين فنفس الوقت: imparfait." },
+      { q: "À cette époque, ma grand-mère ___ dans un petit village.", o: ["a habité", "habitait", "habite", "habiterait"], r: 1, fr: "Situation durable dans le passé : imparfait.", ar: "وضعية دايمة فالماضي: imparfait." },
+      { q: "Soudain, la lumière ___.", o: ["s'éteignait", "s'est éteinte", "s'éteint", "s'éteindra"], r: 1, fr: "« Soudain » annonce une action ponctuelle : passé composé.", ar: "كلمة Soudain كتعلن على حدث مفاجئ: passé composé." }
+    ] },
+  { id: "subjonctif", titre: { fr: "Le subjonctif", ar: "صيغة Subjonctif" },
+    rappel: { fr: "On utilise le subjonctif après l'obligation (il faut que), le souhait (je veux que), les sentiments (je suis content que), le doute (je ne pense pas que) et certaines conjonctions (bien que, pour que, avant que).",
+              ar: "كنستعملو subjonctif من بعد الوجوب (il faut que)، الرغبة (je veux que)، المشاعر، الشك (je ne pense pas que)، وبعض الأدوات (bien que, pour que, avant que)." },
+    q: [
+      { q: "Il faut que tu ___ ce formulaire avant lundi.", o: ["remplis", "remplisses", "rempliras", "remplissais"], r: 1, fr: "« Il faut que » + subjonctif.", ar: "Il faut que + subjonctif." },
+      { q: "Je souhaite que vous ___ à la réunion.", o: ["venez", "veniez", "viendrez", "venir"], r: 1, fr: "Le souhait entraîne le subjonctif.", ar: "التمني كيطلب subjonctif." },
+      { q: "Bien qu'il ___ fatigué, il continue de travailler.", o: ["est", "soit", "sera", "était"], r: 1, fr: "« Bien que » + subjonctif.", ar: "Bien que + subjonctif." },
+      { q: "Je pense qu'il ___ raison.", o: ["ait", "a", "aie", "avoir"], r: 1, fr: "« Je pense que » à la forme affirmative + indicatif.", ar: "Je pense que فالإثبات كتاخد indicatif." },
+      { q: "Je ne pense pas qu'il ___ raison.", o: ["a", "ait", "aura", "avait"], r: 1, fr: "À la forme négative, « penser que » exprime un doute : subjonctif.", ar: "فالنفي كتعبر على الشك: subjonctif." },
+      { q: "Je suis content que tu ___ ton examen.", o: ["as réussi", "aies réussi", "réussiras", "réussissais"], r: 1, fr: "Sentiment + subjonctif (ici passé).", ar: "المشاعر + subjonctif (هنا فالماضي)." },
+      { q: "Après qu'il ___, nous avons fermé la porte.", o: ["soit parti", "est parti", "partira", "partir"], r: 1, fr: "« Après que » se construit avec l'indicatif (contrairement à « avant que »).", ar: "Après que كتاخد indicatif، عكس avant que." },
+      { q: "Je t'explique pour que tu ___ bien.", o: ["comprends", "comprennes", "comprendras", "compris"], r: 1, fr: "« Pour que » + subjonctif.", ar: "Pour que + subjonctif." }
+    ] },
+  { id: "conditionnel", titre: { fr: "Conditionnel et hypothèse", ar: "الشرط والصيغة الشرطية" },
+    rappel: { fr: "Si + présent → futur ou impératif. Si + imparfait → conditionnel présent. Si + plus-que-parfait → conditionnel passé. Le conditionnel sert aussi à la politesse (je voudrais, pourriez-vous).",
+              ar: "Si + présent ← futur. Si + imparfait ← conditionnel présent. Si + plus-que-parfait ← conditionnel passé. وكيستعمل conditionnel حتى للأدب (je voudrais, pourriez-vous)." },
+    q: [
+      { q: "___-vous m'indiquer le chemin, s'il vous plaît ?", o: ["Pourriez", "Pourrez", "Pouviez", "Puissiez"], r: 0, fr: "Demande polie : conditionnel présent.", ar: "طلب مؤدب: conditionnel présent." },
+      { q: "Si j'avais plus de temps, j'___ le piano.", o: ["apprendrai", "apprendrais", "apprenais", "apprendrait"], r: 1, fr: "Si + imparfait → conditionnel présent (je → -ais).", ar: "Si + imparfait ← conditionnel présent (je ← ais-)." },
+      { q: "Si tu ___ ce soir, appelle-moi.", o: ["sors", "sortirais", "sortirait", "sortiras"], r: 0, fr: "Après « si » de condition, jamais de futur ni de conditionnel : présent.", ar: "من بعد si الشرطية ما كنستعملوش futur ولا conditionnel: présent." },
+      { q: "Si nous étions partis plus tôt, nous ___ le train.", o: ["aurions pris", "aurons pris", "prendrions", "avions pris"], r: 0, fr: "Si + plus-que-parfait → conditionnel passé.", ar: "Si + plus-que-parfait ← conditionnel passé." },
+      { q: "J'___ voulu vous parler de mon dossier.", o: ["aurais", "aurai", "avais", "aie"], r: 0, fr: "Politesse au passé : conditionnel passé « j'aurais voulu ». « J'aurai » est un futur.", ar: "أدب فالماضي: j'aurais voulu. أما j'aurai فهي مستقبل." },
+      { q: "Si elle ___ le permis, elle achèterait une voiture.", o: ["a", "avait", "aurait", "aura"], r: 1, fr: "Conditionnel dans la principale → imparfait après « si ».", ar: "conditionnel فالجملة الرئيسية ← imparfait من بعد si." },
+      { q: "À votre place, j'___ ce poste.", o: ["accepterai", "accepterais", "acceptais", "accepte"], r: 1, fr: "Conseil (« à votre place ») : conditionnel présent.", ar: "النصيحة (à votre place): conditionnel présent." },
+      { q: "Au cas où il ___, prenez un parapluie.", o: ["pleut", "pleuvrait", "pleuve", "pleuvra"], r: 1, fr: "« Au cas où » + conditionnel.", ar: "Au cas où + conditionnel." }
+    ] },
+  { id: "relatifs", titre: { fr: "Pronoms relatifs", ar: "أسماء الموصول" },
+    rappel: { fr: "Qui = sujet. Que = COD. Où = lieu ou temps. Dont = remplace un complément introduit par « de ». Lequel, laquelle… = après une préposition (pour, avec, sur…).",
+              ar: "Qui = فاعل. Que = مفعول به. Où = مكان أو زمان. Dont = كتعوض كلمة جات من بعد de. Lequel/laquelle = من بعد حرف جر (pour, avec…)." },
+    q: [
+      { q: "Le livre ___ je t'ai parlé est sorti.", o: ["que", "dont", "où", "qui"], r: 1, fr: "Parler de quelque chose → dont.", ar: "parler de ← dont." },
+      { q: "La ville ___ je suis né est petite.", o: ["que", "dont", "où", "qui"], r: 2, fr: "Complément de lieu → où.", ar: "مكان ← où." },
+      { q: "C'est un collègue ___ m'aide beaucoup.", o: ["que", "qui", "dont", "où"], r: 1, fr: "Le pronom est sujet du verbe « aide » → qui.", ar: "الضمير فاعل ديال aide ← qui." },
+      { q: "Le film ___ nous avons vu était long.", o: ["qui", "que", "dont", "où"], r: 1, fr: "« Le film » est COD de « avons vu » → que.", ar: "le film مفعول به ← que." },
+      { q: "L'entreprise pour ___ je travaille recrute.", o: ["qui", "laquelle", "lequel", "dont"], r: 1, fr: "Après une préposition, pour une chose féminine → laquelle.", ar: "من بعد حرف جر ومع شي حاجة مؤنثة ← laquelle." },
+      { q: "Voici l'ami ___ je t'ai présenté le frère.", o: ["que", "dont", "duquel", "à qui"], r: 1, fr: "Le frère de l'ami → dont.", ar: "le frère de l'ami ← dont." },
+      { q: "Le jour ___ je suis arrivé, il neigeait.", o: ["que", "où", "dont", "qui"], r: 1, fr: "Complément de temps → où.", ar: "زمان ← où." },
+      { q: "Ce ___ j'ai besoin, c'est de repos.", o: ["que", "dont", "qui", "quoi"], r: 1, fr: "Avoir besoin de → ce dont.", ar: "avoir besoin de ← ce dont." }
+    ] },
+  { id: "pronoms", titre: { fr: "Pronoms COD, COI, y et en", ar: "الضمائر COD وCOI وy وen" },
+    rappel: { fr: "Le, la, les = COD (personne ou chose). Lui, leur = COI (à quelqu'un). Y = à + lieu ou chose. En = de + chose ou quantité. Ordre : me/te/nous/vous → le/la/les → lui/leur → y → en.",
+              ar: "le/la/les = مفعول به مباشر. lui/leur = لشي واحد (à quelqu'un). y = à + مكان أو حاجة. en = de + حاجة أو كمية." },
+    q: [
+      { q: "Tu as parlé à ta mère ? Oui, je ___ ai parlé.", o: ["la", "lui", "leur", "y"], r: 1, fr: "Parler à quelqu'un (singulier) → lui.", ar: "parler à + شخص واحد ← lui." },
+      { q: "Tu vas à Québec demain ? Oui, j'___ vais.", o: ["en", "y", "le", "lui"], r: 1, fr: "Lieu introduit par « à » → y.", ar: "مكان مع à ← y." },
+      { q: "Tu as des enfants ? Oui, j'___ ai deux.", o: ["les", "y", "en", "leur"], r: 2, fr: "Quantité → en.", ar: "كمية ← en." },
+      { q: "Tu connais ces étudiants ? Oui, je ___ connais.", o: ["leur", "les", "en", "y"], r: 1, fr: "Connaître quelqu'un (COD pluriel) → les.", ar: "connaître + مفعول به جمع ← les." },
+      { q: "Tu penses à ton examen ? Oui, j'___ pense souvent.", o: ["y", "en", "le", "lui"], r: 0, fr: "Penser à + chose → y.", ar: "penser à + حاجة ← y." },
+      { q: "Tu as envoyé la lettre à tes parents ? Oui, je ___ ai envoyée.", o: ["la leur", "leur la", "les lui", "la lui"], r: 0, fr: "COD (la) avant COI (leur).", ar: "COD (la) قبل COI (leur)." },
+      { q: "Il a besoin de son ordinateur ? Oui, il ___ a besoin.", o: ["le", "y", "en", "lui"], r: 2, fr: "Avoir besoin de + chose → en.", ar: "avoir besoin de + حاجة ← en." },
+      { q: "Tu as écrit à tes amis ? Non, je ne ___ ai pas encore écrit.", o: ["les", "leur", "lui", "en"], r: 1, fr: "Écrire à des personnes (pluriel) → leur, sans « s ».", ar: "écrire à + أشخاص ← leur بلا s." }
+    ] },
+  { id: "connecteurs", titre: { fr: "Connecteurs logiques", ar: "أدوات الربط المنطقي" },
+    rappel: { fr: "Cause : car, parce que, en effet, grâce à. Conséquence : donc, c'est pourquoi, par conséquent. Opposition : mais, cependant, pourtant, alors que, en revanche. Concession : bien que (+ subjonctif), malgré (+ nom).",
+              ar: "السبب: car, parce que, en effet. النتيجة: donc, c'est pourquoi. التعارض: cependant, pourtant, alors que. التنازل: bien que + subjonctif، malgré + اسم." },
+    q: [
+      { q: "Il pleuvait, ___ nous sommes restés à la maison.", o: ["donc", "pourtant", "cependant", "bien que"], r: 0, fr: "Conséquence → donc.", ar: "نتيجة ← donc." },
+      { q: "Le télétravail est pratique. ___, il peut isoler les employés.", o: ["Par conséquent", "Cependant", "En effet", "Ainsi"], r: 1, fr: "Opposition entre deux idées → cependant.", ar: "تعارض بين فكرتين ← cependant." },
+      { q: "Je suis d'accord avec cette idée. ___, elle permet de réduire la pollution.", o: ["En effet", "Pourtant", "Au contraire", "Bien que"], r: 0, fr: "On justifie ce qui précède → en effet.", ar: "كنبررو الفكرة اللي قبل ← en effet." },
+      { q: "___ il soit malade, il est venu travailler.", o: ["Malgré qu'", "Bien qu'", "Pourtant", "Puisqu'"], r: 1, fr: "Concession + subjonctif → bien que. « Malgré que » est à éviter à l'écrit.", ar: "تنازل + subjonctif ← bien que. تجنب malgré que فالكتابة." },
+      { q: "___ la pluie, le festival a eu lieu.", o: ["Malgré", "Bien que", "Pourtant", "Grâce"], r: 0, fr: "Concession suivie d'un nom → malgré.", ar: "تنازل ومن بعدو اسم ← malgré." },
+      { q: "Certains pensent que les réseaux sociaux isolent les jeunes, ___ d'autres estiment qu'ils les rapprochent.", o: ["alors que", "donc", "car", "puisque"], r: 0, fr: "Opposition entre deux opinions → alors que. Très utile en tâche 3.", ar: "تعارض بين رأيين ← alors que. مفيدة بزاف فالمهمة 3." },
+      { q: "___ conclusion, je pense que cette mesure est utile.", o: ["En", "Par", "Pour", "De"], r: 0, fr: "Expression figée : en conclusion.", ar: "عبارة ثابتة: en conclusion." },
+      { q: "Il a réussi ___ son travail régulier.", o: ["grâce à", "à cause de", "malgré", "faute de"], r: 0, fr: "Cause positive → grâce à. « À cause de » s'emploie pour une cause négative.", ar: "سبب إيجابي ← grâce à. أما à cause de فللسبب السلبي." }
+    ] },
+  { id: "prepositions", titre: { fr: "Prépositions de lieu et de temps", ar: "حروف الجر للمكان والزمان" },
+    rappel: { fr: "À + ville. En + pays féminin. Au + pays masculin. Aux + pays pluriel. Depuis = action qui continue. Il y a = moment passé. Pendant = durée terminée. Dans = futur.",
+              ar: "à + مدينة. en + بلد مؤنث. au + بلد مذكر. aux + بلد جمع. depuis = حاجة مازال مستمرة. il y a = شحال هادي. pendant = مدة سالات. dans = المستقبل." },
+    q: [
+      { q: "J'habite ___ Canada.", o: ["en", "au", "à", "aux"], r: 1, fr: "Le Canada est masculin → au.", ar: "le Canada مذكر ← au." },
+      { q: "Elle travaille ___ Montréal.", o: ["en", "au", "à", "dans"], r: 2, fr: "Ville → à.", ar: "مدينة ← à." },
+      { q: "Nous partons ___ France cet été.", o: ["en", "au", "à", "aux"], r: 0, fr: "La France est féminin → en.", ar: "la France مؤنث ← en." },
+      { q: "Il vit ___ États-Unis.", o: ["en", "au", "à", "aux"], r: 3, fr: "Pays pluriel → aux.", ar: "بلد جمع ← aux." },
+      { q: "J'apprends le français ___ trois ans.", o: ["depuis", "pendant", "il y a", "dans"], r: 0, fr: "L'action continue aujourd'hui → depuis.", ar: "الحدث مازال مستمر ← depuis." },
+      { q: "Je suis arrivé au Québec ___ deux ans.", o: ["depuis", "il y a", "pendant", "en"], r: 1, fr: "Moment précis dans le passé → il y a.", ar: "لحظة فالماضي ← il y a." },
+      { q: "J'ai vécu à Rabat ___ cinq ans, puis je suis parti.", o: ["depuis", "pendant", "il y a", "dans"], r: 1, fr: "Durée terminée → pendant.", ar: "مدة سالات ← pendant." },
+      { q: "Le train part ___ dix minutes.", o: ["dans", "en", "depuis", "il y a"], r: 0, fr: "Moment futur à partir de maintenant → dans.", ar: "وقت فالمستقبل انطلاقا من دابا ← dans." }
+    ] },
+  { id: "negation", titre: { fr: "Négation et registre formel", ar: "النفي والمستوى الرسمي" },
+    rappel: { fr: "À l'écrit, on garde toujours le « ne » de la négation. Dans une lettre formelle : « Madame, Monsieur, » au début et une formule de politesse complète à la fin.",
+              ar: "فالكتابة ديما كنكتبو ne ديال النفي. فالرسالة الرسمية: Madame, Monsieur فالبداية وصيغة احترام كاملة فالختام." },
+    q: [
+      { q: "Je ___ ai pas reçu votre réponse.", o: ["n'", "ne", "pas", "non"], r: 0, fr: "À l'écrit, le « ne » est obligatoire ; devant une voyelle → n'.", ar: "ne ضرورية فالكتابة؛ قدام حرف علة ← n'." },
+      { q: "Il ne mange ___ viande ___ poisson.", o: ["ni … ni", "pas … pas", "que … que", "jamais … ni"], r: 0, fr: "Double négation de deux éléments → ne… ni… ni.", ar: "نفي جوج عناصر ← ne… ni… ni." },
+      { q: "Je n'ai ___ dix minutes pour finir.", o: ["que", "pas", "rien", "plus"], r: 0, fr: "« Ne… que » = seulement.", ar: "ne… que = غير / فقط." },
+      { q: "Je ne connais ___ dans cette ville.", o: ["personne", "rien", "aucun", "jamais"], r: 0, fr: "Aucune personne → ne… personne.", ar: "حتى شخص ← ne… personne." },
+      { q: "Quelle formule d'ouverture convient à un courriel formel ?", o: ["Madame, Monsieur,", "Salut, ça va ?", "Coucou,", "Hé !"], r: 0, fr: "Courrier formel → « Madame, Monsieur, ».", ar: "رسالة رسمية ← Madame, Monsieur." },
+      { q: "Quelle formule de fin convient à une lettre formelle ?", o: ["Je vous prie d'agréer mes salutations distinguées.", "Bisous !", "À plus !", "Ciao,"], r: 0, fr: "Formule de politesse formelle complète.", ar: "صيغة احترام رسمية كاملة." },
+      { q: "Merci de ___ fumer à l'intérieur.", o: ["ne pas", "pas", "ne", "non pas"], r: 0, fr: "Devant un infinitif, les deux mots se placent ensemble : ne pas + infinitif.", ar: "قدام المصدر كنحطو ne pas مجموعين." },
+      { q: "Je n'ai ___ fait ce genre de travail.", o: ["jamais", "aucun", "personne", "ni"], r: 0, fr: "Négation du temps → ne… jamais.", ar: "نفي الزمن ← ne… jamais." }
+    ] },
+  { id: "homophones", titre: { fr: "Homophones et orthographe", ar: "الكلمات المتشابهة في النطق" },
+    rappel: { fr: "a (verbe avoir) / à (préposition). ou (ou bien) / où (lieu). se (pronom) / ce (démonstratif). ses (à lui) / ces (ceux-là). c'est (cela est) / s'est (verbe pronominal). leur (devant un verbe, invariable) / leurs (devant un nom pluriel).",
+              ar: "a فعل / à حرف جر. ou = أو / où = فين. se ضمير / ce اسم إشارة. ses ديالو / ces هادو. leur قدام الفعل بلا s / leurs قدام اسم جمع." },
+    q: [
+      { q: "Il ___ un rendez-vous ___ 10 heures.", o: ["a / à", "à / a", "a / a", "à / à"], r: 0, fr: "Il a (avoir) un rendez-vous à (préposition) 10 heures.", ar: "il a (فعل avoir) و à (حرف جر)." },
+      { q: "Je ne sais pas ___ il habite.", o: ["ou", "où", "houx", "août"], r: 1, fr: "Lieu → où, avec accent.", ar: "مكان ← où بالعلامة." },
+      { q: "Il ___ lève tôt.", o: ["se", "ce", "ceux", "ses"], r: 0, fr: "Pronom du verbe pronominal « se lever » → se.", ar: "ضمير الفعل se lever ← se." },
+      { q: "Elle a oublié ___ clés chez elle.", o: ["ces", "ses", "c'est", "s'est"], r: 1, fr: "Les clés à elle → ses.", ar: "المفاتيح ديالها ← ses." },
+      { q: "___ difficile de trouver un logement.", o: ["C'est", "S'est", "Ses", "Ces"], r: 0, fr: "Cela est difficile → c'est.", ar: "cela est ← c'est." },
+      { q: "Je ___ ai donné leurs documents.", o: ["leur", "leurs", "l'heure", "leurre"], r: 0, fr: "Devant un verbe, « leur » est invariable.", ar: "قدام الفعل leur بلا s." },
+      { q: "___ livre préfères-tu ?", o: ["Quel", "Quelle", "Qu'elle", "Quels"], r: 0, fr: "Livre est masculin singulier → quel.", ar: "livre مذكر مفرد ← quel." },
+      { q: "Je pense ___ a raison.", o: ["qu'elle", "quelle", "quel", "quelles"], r: 0, fr: "Que + elle → qu'elle (on peut remplacer par « qu'il »).", ar: "que + elle ← qu'elle (تقدر تعوضها بـ qu'il)." }
+    ] }
+];

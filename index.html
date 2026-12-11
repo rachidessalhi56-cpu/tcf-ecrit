@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twins TCF Écrit – Entraînement à l'expression écrite</title>
+<meta name="claude:search" content="Site d'entraînement à l'expression écrite du TCF Canada, en français et en arabe. On y écrit les trois tâches sous chronomètre avec un compteur de mots, puis on se corrige avec une grille et un texte modèle. Il propose aussi des exercices de grammaire et un entraîneur de clavier par niveaux (AZERTY, canadien, QWERTY). Ressemble à un simulateur d'examen et à un logiciel de dactylographie.">
+<meta name="description" content="Entraînez-vous à l'expression écrite du TCF Canada dans les conditions de l'examen : chronomètre, compteur de mots, autocorrection, grammaire et clavier.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect x='5' y='3' width='28' height='34' rx='3' fill='%230a4da2'/%3E%3Cpath d='M23 29l4 4 9-12' fill='none' stroke='%23c8102e' stroke-width='3.4'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#accueil" aria-label="Twins TCF Écrit">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="3" width="28" height="34" rx="3" fill="#0a4da2"/><path d="M11 13h16M11 19h16M11 25h10" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><path d="M23 29l4 4 9-12" fill="none" stroke="#c8102e" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="fr">Twins TCF</span>
+    </a>
+    <nav class="nav" aria-label="Menu">
+      <a href="#accueil" data-i18n="nav.accueil"></a>
+      <a href="#ecrire" data-i18n="nav.ecrire"></a>
+      <a href="#examen" data-i18n="nav.examen"></a>
+      <a href="#grammaire" data-i18n="nav.grammaire"></a>
+      <a href="#clavier" data-i18n="nav.clavier"></a>
+      <a href="#methode" data-i18n="nav.methode"></a>
+      <a href="#progres" data-i18n="nav.progres"></a>
+    </nav>
+    <button class="langBtn" id="langBtn" type="button" data-i18n="lang"></button>
+  </div>
+</header>
+
+<main>
+<!-- ============ ACCUEIL ============ -->
+<section id="v-accueil" class="view">
+  <div class="band hero">
+    <div class="wrap heroGrid">
+      <div>
+        <h1 data-i18n="hero.titre"></h1>
+        <p data-i18n="hero.sous"></p>
+        <div class="row">
+          <a class="btn" href="#ecrire" data-i18n="hero.cta1"></a>
+          <a class="btn ghost" href="#examen" data-i18n="hero.cta2"></a>
+        </div>
+      </div>
+      <div class="sheet" aria-hidden="true">
+        <div class="stamp"><b id="demoClock">29:41</b><small>restantes</small></div>
+        <div class="head"><b>TÂCHE 3</b><span>120 mots minimum, 180 mots maximum</span></div>
+        <div class="lines"><span id="demoText"></span><span class="caret"></span></div>
+        <div class="sfoot"><span>Nombre de mots :</span><span class="box" id="demoCount">0</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="wrap">
+      <h2 data-i18n="choix.titre"></h2>
+      <table class="tasks">
+        <thead><tr><th data-i18n="choix.tache"></th><th data-i18n="choix.mots"></th><th data-i18n="choix.temps"></th><th></th></tr></thead>
+        <tbody id="homeTasks"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="band soft">
+    <div class="wrap">
+      <h2 data-i18n="etapes.titre"></h2>
+      <ol class="steps">
+        <li data-i18n="etape1"></li><li data-i18n="etape2"></li><li data-i18n="etape3"></li><li data-i18n="etape4"></li><li data-i18n="etape5"></li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="wrap mods">
+      <div class="mod">
+        <svg viewBox="0 0 72 72" aria-hidden="true"><rect x="8" y="6" width="44" height="58" rx="4" fill="var(--soft)" stroke="var(--blue)" stroke-width="2"/><path d="M16 20h28M16 30h28M16 40h18" stroke="var(--blue)" stroke-width="3" stroke-linecap="round"/><path d="M36 50l8 8 18-24" fill="none" stroke="var(--red)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div><h3 data-i18n="mod.gram.titre"></h3><p data-i18n="mod.gram.txt"></p><a class="btn ghost" href="#grammaire" data-i18n="mod.open"></a></div>
+      </div>
+      <div class="mod">
+        <svg viewBox="0 0 72 72" aria-hidden="true"><rect x="4" y="18" width="64" height="40" rx="6" fill="var(--soft)" stroke="var(--blue)" stroke-width="2"/><g fill="var(--blue)"><rect x="11" y="25" width="8" height="7" rx="2"/><rect x="22" y="25" width="8" height="7" rx="2"/><rect x="33" y="25" width="8" height="7" rx="2" fill="var(--red)"/><rect x="44" y="25" width="8" height="7" rx="2"/><rect x="55" y="25" width="6" height="7" rx="2"/><rect x="14" y="35" width="8" height="7" rx="2"/><rect x="25" y="35" width="8" height="7" rx="2"/><rect x="36" y="35" width="8" height="7" rx="2"/><rect x="47" y="35" width="10" height="7" rx="2"/><rect x="20" y="45" width="32" height="6" rx="2"/></g></svg>
+        <div><h3 data-i18n="mod.kb.titre"></h3><p data-i18n="mod.kb.txt"></p><a class="btn ghost" href="#clavier" data-i18n="mod.open"></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S'ENTRAÎNER (une tâche) ============ -->
+<section id="v-ecrire" class="view hidden"></section>
+
+<!-- ============ EXAMEN COMPLET ============ -->
+<section id="v-examen" class="view hidden"></section>
+
+<!-- ============ GRAMMAIRE ============ -->
+<section id="v-grammaire" class="view hidden"></section>
+
+<!-- ============ CLAVIER ============ -->
+<section id="v-clavier" class="view hidden"></section>
+
+<!-- ============ MÉTHODE ============ -->
+<section id="v-methode" class="view hidden">
+  <div class="band">
+    <div class="wrap">
+      <h1 data-i18n="me.titre"></h1>
+      <nav class="toc" aria-label="Sections">
+        <a href="#methode" data-go="m-format"><span data-only="fr">Le format</span><span data-only="ar">شكل الاختبار</span></a>
+        <a href="#methode" data-go="m-mots"><span data-only="fr">Compter les mots</span><span data-only="ar">حساب الكلمات</span></a>
+        <a href="#methode" data-go="m-temps"><span data-only="fr">Gérer le temps</span><span data-only="ar">تسيير الوقت</span></a>
+        <a href="#methode" data-go="m-t1"><span data-only="fr">Tâche 1</span><span data-only="ar">المهمة 1</span></a>
+        <a href="#methode" data-go="m-t2"><span data-only="fr">Tâche 2</span><span data-only="ar">المهمة 2</span></a>
+        <a href="#methode" data-go="m-t3"><span data-only="fr">Tâche 3</span><span data-only="ar">المهمة 3</span></a>
+        <a href="#methode" data-go="m-relire"><span data-only="fr">Se relire</span><span data-only="ar">المراجعة</span></a>
+      </nav>
+
+      <h2 id="m-format" style="margin-top:28px"><span data-only="fr">Le format de l'épreuve</span><span data-only="ar">شكل اختبار التعبير الكتابي</span></h2>
+      <p data-only="fr">60 minutes pour trois tâches, à faire dans l'ordre. Une copie peut être notée « A1 non atteint » si le nombre de mots n'est pas respecté, si une tâche est hors sujet ou si une tâche manque.</p>
+      <p data-only="ar">60 دقيقة لثلاث مهام، كتدار بالترتيب. النص يقدر ياخد « A1 non atteint » إلا ما احترمتيش عدد الكلمات، أو خرجتي على الموضوع، أو خليتي شي مهمة بلا جواب.</p>
+      <table class="mtab stack">
+        <thead><tr><th data-i18n="choix.tache"></th><th>Type</th><th data-i18n="choix.mots"></th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td class="fr">Message (décrire, raconter, expliquer) à un destinataire précis</td><td class="fr">60 – 120</td></tr>
+          <tr><td>2</td><td class="fr">Article, courriel, blog : raconter une expérience, donner ses impressions</td><td class="fr">120 – 150</td></tr>
+          <tr><td>3</td><td class="fr">Présenter deux opinions (40 – 60 mots) puis donner la sienne (80 – 120 mots)</td><td class="fr">120 – 180</td></tr>
+        </tbody>
+      </table>
+      <p class="small mute"><span data-only="fr">Source : France Éducation international, présentation officielle du TCF Canada. Vérifiez toujours les consignes à jour sur le site officiel avant l'examen.</span><span data-only="ar">المصدر: France Éducation international. تأكد ديما من التعليمات المحدثة فالموقع الرسمي قبل الامتحان.</span> <a href="https://www.france-education-international.fr/test/tcf-canada" target="_blank" rel="noopener">france-education-international.fr</a></p>
+
+      <h2 id="m-mots" style="margin-top:28px"><span data-only="fr">Compter les mots comme le correcteur</span><span data-only="ar">حساب الكلمات بحال المصحح</span></h2>
+      <p data-only="fr">Règle officielle : un mot = tout ensemble de signes placé entre deux espaces. Le compteur de ce site applique cette règle.</p>
+      <p data-only="ar">القاعدة الرسمية: الكلمة = كل مجموعة ديال الحروف بين جوج مسافات. العداد ديال الموقع كيطبق هاد القاعدة.</p>
+      <table class="mtab stack fr">
+        <thead><tr><th>Exemple</th><th>Mots</th></tr></thead>
+        <tbody><tr><td>Un bon sujet</td><td>3</td></tr><tr><td>c'est-à-dire</td><td>1</td></tr><tr><td>aujourd'hui</td><td>1</td></tr><tr><td>J'ai 25 ans.</td><td>3</td></tr></tbody>
+      </table>
+
+      <h2 id="m-temps" style="margin-top:28px"><span data-only="fr">Gérer ses 60 minutes</span><span data-only="ar">كيفاش تقسم 60 دقيقة</span></h2>
+      <table class="mtab stack">
+        <thead><tr><th data-i18n="choix.tache"></th><th data-i18n="choix.temps"></th><th><span data-only="fr">Pourquoi</span><span data-only="ar">علاش</span></th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>10 min</td><td><span data-only="fr">Texte court et guidé : ne pas y perdre de temps.</span><span data-only="ar">نص قصير وموجه: ما تضيعش فيه الوقت.</span></td></tr>
+          <tr><td>2</td><td>20 min</td><td><span data-only="fr">Un récit organisé avec des détails.</span><span data-only="ar">حكاية منظمة بالتفاصيل.</span></td></tr>
+          <tr><td>3</td><td>25 min</td><td><span data-only="fr">La plus exigeante : lire les documents, reformuler, argumenter.</span><span data-only="ar">الأصعب: قراءة الوثائق، إعادة الصياغة، والحجاج.</span></td></tr>
+          <tr><td>✓</td><td>5 min</td><td><span data-only="fr">Relecture finale et vérification du nombre de mots.</span><span data-only="ar">مراجعة نهائية والتأكد من عدد الكلمات.</span></td></tr>
+        </tbody>
+      </table>
+
+      <div class="cols2">
+        <div>
+          <h2 id="m-t1" style="margin-top:28px"><span data-only="fr">Tâche 1 : le message</span><span data-only="ar">المهمة 1: الرسالة</span></h2>
+          <p data-only="fr">Salutation adaptée, raison du message, les informations demandées (une phrase par élément de la consigne), une question ou une demande, formule de fin et signature.</p>
+          <p data-only="ar">تحية مناسبة، سبب الرسالة، المعلومات المطلوبة (جملة لكل عنصر فالسؤال)، سؤال أو طلب، صيغة الختام والتوقيع.</p>
+          <ul class="phr fr"><li>Je t'écris pour te raconter…</li><li>Je vous contacte au sujet de…</li><li>Pourrais-tu me dire si… ?</li><li>J'ai hâte de te lire. À bientôt,</li><li>Je vous remercie par avance. Cordialement,</li></ul>
+        </div>
+        <div>
+          <h2 id="m-t2" style="margin-top:28px"><span data-only="fr">Tâche 2 : le récit</span><span data-only="ar">المهمة 2: الحكي</span></h2>
+          <p data-only="fr">Un titre si c'est un article. Situez (quand, où, avec qui), racontez dans l'ordre avec passé composé et imparfait, donnez votre impression et une recommandation.</p>
+          <p data-only="ar">عنوان إلا كان مقال. حدد الزمان والمكان والأشخاص، احكي بالترتيب بـ passé composé و imparfait، عطي انطباعك ونصيحة.</p>
+          <ul class="phr fr"><li>Le week-end dernier, j'ai eu la chance de…</li><li>Au début… Ensuite… Finalement…</li><li>Ce qui m'a le plus marqué, c'est…</li><li>Je vous recommande vivement…</li></ul>
+        </div>
+      </div>
+
+      <h2 id="m-t3" style="margin-top:28px"><span data-only="fr">Tâche 3 : comparer et argumenter</span><span data-only="ar">المهمة 3: المقارنة والحجاج</span></h2>
+      <div class="cols2">
+        <div>
+          <h3><span data-only="fr">Partie 1 (40 à 60 mots)</span><span data-only="ar">الجزء 1 (40 إلى 60 كلمة)</span></h3>
+          <p data-only="fr">Présentez les deux opinions avec vos propres mots, sans donner votre avis. Ne recopiez jamais les documents.</p>
+          <p data-only="ar">قدم الرأيين بكلماتك، بلا ما تعطي رأيك. ما تنقلش الوثائق أبدا.</p>
+          <ul class="phr fr"><li>Pour X, … En revanche, Y estime que…</li><li>Selon X, … Y, au contraire, pense que…</li><li>Le premier document défend… alors que le second…</li></ul>
+        </div>
+        <div>
+          <h3><span data-only="fr">Partie 2 (80 à 120 mots)</span><span data-only="ar">الجزء 2 (80 إلى 120 كلمة)</span></h3>
+          <p data-only="fr">Annoncez votre position, donnez deux arguments avec un exemple personnel, nuancez, puis concluez.</p>
+          <p data-only="ar">علن على موقفك، عطي جوج حجج مع مثال شخصي، زيد تحفظ، ومن بعد ختم.</p>
+          <ul class="phr fr"><li>À mon avis, … / Pour ma part, …</li><li>D'abord… Ensuite… De plus…</li><li>Par exemple, quand je…</li><li>Cependant, je reconnais que…</li><li>C'est pourquoi je pense que…</li></ul>
+        </div>
+      </div>
+
+      <h2 id="m-relire" style="margin-top:28px"><span data-only="fr">Se relire en trois passages</span><span data-only="ar">المراجعة على ثلاث مرات</span></h2>
+      <ol class="steps" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+        <li><span data-only="fr">Le fond : la consigne est-elle respectée ? Le registre (tu / vous) est-il le bon ?</span><span data-only="ar">المضمون: واش احترمتي المطلوب؟ واش المستوى (tu / vous) صحيح؟</span></li>
+        <li><span data-only="fr">Les verbes : temps, terminaisons, accords sujet-verbe et participes passés.</span><span data-only="ar">الأفعال: الأزمنة، النهايات، التطابق.</span></li>
+        <li><span data-only="fr">Les détails : accents, homophones (a/à, ou/où), ponctuation, majuscules, nombre de mots.</span><span data-only="ar">التفاصيل: العلامات، الكلمات المتشابهة، الترقيم، الحروف الكبيرة، عدد الكلمات.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROGRÈS ============ -->
+<section id="v-progres" class="view hidden"></section>
+</main>
+
+<footer class="band foot">
+  <div class="wrap">
+    <p><b data-i18n="pied.prepare"></b></p>
+    <p data-i18n="pied.avert"></p>
+    <div class="row">
+      <a id="lienYt" href="https://www.youtube.com/@twins-tech" target="_blank" rel="noopener" data-i18n="pied.chaine"></a>
+      <a id="lienSite" href="https://twinsimmigration.com" target="_blank" rel="noopener" data-i18n="pied.site"></a>
+    </div>
+  </div>
+</footer>
+
+<script src="config.js"></script>
+<script src="data/i18n.js"></script>
+<script src="data/sujets.js"></script>
+<script src="data/grammaire.js"></script>
+<script src="data/clavier.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/ecrit.js"></script>
+<script src="assets/grammaire.js"></script>
+<script src="assets/clavier.js"></script>
+<script src="assets/progres.js"></script>
+</body>
+</html>
