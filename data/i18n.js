@@ -1,7 +1,7 @@
 /* Textes de l'interface en français (fr) et en arabe (ar). */
 window.I18N = {
   fr: {
-    "nav.accueil": "Accueil", "nav.ecrire": "S'entraîner", "nav.examen": "Examen 60 min", "nav.grammaire": "Grammaire",
+    "nav.accueil": "Accueil", "nav.pourquoi": "Pourquoi l'écrit ?", "pq.lien": "Comprendre pourquoi", "nav.ecrire": "S'entraîner", "nav.examen": "Examen 60 min", "nav.grammaire": "Grammaire",
     "nav.clavier": "Clavier", "nav.methode": "Méthode", "nav.progres": "Mes progrès", "lang": "العربية",
     "hero.titre": "Entraînez-vous à l'expression écrite du TCF Canada comme le jour de l'examen",
     "hero.sous": "Chronomètre, compteur de mots selon la règle officielle, correcteur automatique désactivé, copier-coller bloqué. Vous écrivez seul, puis vous vous corrigez avec une grille et un modèle.",
@@ -18,7 +18,7 @@ window.I18N = {
     "pied.prepare": "Préparé par : l'équipe Twins Tech (الأخوين للتقنية)",
     "pied.avert": "Site indépendant d'entraînement. Il n'est pas affilié à France Éducation international ni à IRCC. Les sujets sont originaux et ne sont pas des sujets officiels. Nous ne sommes pas conseillers en immigration : nous partageons de l'information.",
     "pied.chaine": "Notre chaîne YouTube", "pied.site": "Twins Immigration",
-    "ec.titre": "Entraînement par tâche", "ec.tache": "Tâche", "ec.sujet": "Sujet", "ec.aleatoire": "Sujet au hasard",
+    "ec.titre": "Entraînement par tâche", "ec.tache": "Tâche", "ec.sujet": "Sujet", "ec.aleatoire": "Sujet au hasard", "ec.nbSujets": "sujets dans cette tâche",
     "ec.duree": "Durée (minutes)", "ec.compteur": "Afficher le compteur de mots pendant l'écriture", "ec.accents": "Afficher la barre d'accents",
     "ec.colle": "Bloquer le copier-coller (conditions d'examen)", "ec.commencer": "Commencer le chronomètre",
     "ec.regles": "Pendant l'épreuve : pas de correcteur, pas de dictionnaire, pas de traduction. Le texte se bloque quand le temps est écoulé.",
@@ -50,7 +50,7 @@ window.I18N = {
     "pr.gram": "Grammaire", "pr.clavier": "Clavier (meilleure vitesse)", "pr.aucun": "—", "fermer": "Fermer"
   },
   ar: {
-    "nav.accueil": "الرئيسية", "nav.ecrire": "التمرن", "nav.examen": "امتحان 60 دقيقة", "nav.grammaire": "القواعد",
+    "nav.accueil": "الرئيسية", "nav.pourquoi": "علاش الكتابة؟", "pq.lien": "فهم علاش", "nav.ecrire": "التمرن", "nav.examen": "امتحان 60 دقيقة", "nav.grammaire": "القواعد",
     "nav.clavier": "لوحة المفاتيح", "nav.methode": "المنهجية", "nav.progres": "تقدمي", "lang": "Français",
     "hero.titre": "تمرن على التعبير الكتابي ديال TCF Canada بحال نهار الامتحان",
     "hero.sous": "توقيت، عدّاد الكلمات حسب القاعدة الرسمية، بلا مصحح أوتوماتيكي، والنسخ واللصق ممنوع. كتكتب بوحدك، ومن بعد كتصحح راسك بشبكة ونموذج.",
@@ -67,7 +67,7 @@ window.I18N = {
     "pied.prepare": "إعداد: فريق الأخوين للتقنية",
     "pied.avert": "إخلاء مسؤولية: هذا موقع مستقل للتمرن، ماشي تابع لـ France Éducation international ولا لـ IRCC. المواضيع من تأليفنا وماشي مواضيع رسمية. حنا ماشي مستشارين فالهجرة، كنقدمو غير المعلومة.",
     "pied.chaine": "القناة ديالنا على يوتيوب", "pied.site": "Twins Immigration",
-    "ec.titre": "التمرن على مهمة", "ec.tache": "المهمة", "ec.sujet": "الموضوع", "ec.aleatoire": "موضوع عشوائي",
+    "ec.titre": "التمرن على مهمة", "ec.tache": "المهمة", "ec.sujet": "الموضوع", "ec.aleatoire": "موضوع عشوائي", "ec.nbSujets": "موضوع فهاد المهمة",
     "ec.duree": "المدة (بالدقائق)", "ec.compteur": "بيّن عدّاد الكلمات وانا كنكتب", "ec.accents": "بيّن شريط العلامات (é è à…)",
     "ec.colle": "منع النسخ واللصق (ظروف الامتحان)", "ec.commencer": "ابدا التوقيت",
     "ec.regles": "خلال الاختبار: بلا مصحح، بلا قاموس، بلا ترجمة. النص كيتسد ملي يسالي الوقت.",

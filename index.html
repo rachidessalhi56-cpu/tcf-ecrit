@@ -22,6 +22,7 @@
     </a>
     <nav class="nav" aria-label="Menu">
       <a href="#accueil" data-i18n="nav.accueil"></a>
+      <a href="#pourquoi" data-i18n="nav.pourquoi"></a>
       <a href="#ecrire" data-i18n="nav.ecrire"></a>
       <a href="#examen" data-i18n="nav.examen"></a>
       <a href="#grammaire" data-i18n="nav.grammaire"></a>
@@ -52,6 +53,13 @@
         <div class="lines"><span id="demoText"></span><span class="caret"></span></div>
         <div class="sfoot"><span>Nombre de mots :</span><span class="box" id="demoCount">0</span></div>
       </div>
+    </div>
+  </div>
+
+  <div class="band alert">
+    <div class="wrap row" style="justify-content:space-between">
+      <p style="margin:0"><span data-only="fr">Le PEQ n'acceptera plus de demandes. Le PSTQ et Entrée express évaluent aussi votre français écrit, et le récompensent en points.</span><span data-only="ar">PEQ ما بقاش كيقبل الطلبات. PSTQ وEntrée express بجوج كيقيمو حتى الكتابة ديالك بالفرنسية، وكيعطيو عليها النقط.</span></p>
+      <a class="btn ghost" href="#pourquoi" data-i18n="pq.lien"></a>
     </div>
   </div>
 
@@ -112,6 +120,9 @@
         <a href="#methode" data-go="m-t1"><span data-only="fr">Tâche 1</span><span data-only="ar">المهمة 1</span></a>
         <a href="#methode" data-go="m-t2"><span data-only="fr">Tâche 2</span><span data-only="ar">المهمة 2</span></a>
         <a href="#methode" data-go="m-t3"><span data-only="fr">Tâche 3</span><span data-only="ar">المهمة 3</span></a>
+        <a href="#methode" data-go="m-types"><span data-only="fr">Types de sujets</span><span data-only="ar">أنواع المواضيع</span></a>
+        <a href="#methode" data-go="m-expr"><span data-only="fr">Expressions utiles</span><span data-only="ar">عبارات مفيدة</span></a>
+        <a href="#methode" data-go="m-erreurs"><span data-only="fr">Erreurs à éviter</span><span data-only="ar">أخطاء خاصك تتجنبها</span></a>
         <a href="#methode" data-go="m-relire"><span data-only="fr">Se relire</span><span data-only="ar">المراجعة</span></a>
       </nav>
 
@@ -177,6 +188,59 @@
           <ul class="phr fr"><li>À mon avis, … / Pour ma part, …</li><li>D'abord… Ensuite… De plus…</li><li>Par exemple, quand je…</li><li>Cependant, je reconnais que…</li><li>C'est pourquoi je pense que…</li></ul>
         </div>
       </div>
+      <p data-only="fr"><b>Astuce :</b> la consigne demande souvent un article. Vous pouvez commencer par un titre court sous forme de question (« Télétravail : liberté ou isolement ? »). Il donne tout de suite le ton ; par prudence, comptez ses mots dans votre total.</p>
+      <p data-only="ar"><b>نصيحة:</b> بزاف ديال المرات كيطلبو مقال. تقدر تبدا بعنوان قصير على شكل سؤال (<span class="fr">« Télétravail : liberté ou isolement ? »</span>). كيعطي فكرة على الموضوع من الأول؛ وللاحتياط، حسب الكلمات ديالو مع المجموع.</p>
+
+      <h2 id="m-types" style="margin-top:28px"><span data-only="fr">Les types de sujets qui reviennent</span><span data-only="ar">أنواع المواضيع اللي كتتعاود</span></h2>
+      <p data-only="fr">Les sujets changent, mais les situations se répètent. Si vous avez préparé chaque type, aucun sujet ne vous surprendra. Dans « S'entraîner », les sujets sont classés selon ces types.</p>
+      <p data-only="ar">المواضيع كتبدل، ولكن الوضعيات كتتعاود. إلا وجدتي كل نوع، حتى موضوع ما غادي يفاجئك. فصفحة « التمرن » المواضيع مرتبة حسب هاد الأنواع.</p>
+      <table class="mtab stack">
+        <thead><tr><th><span data-only="fr">Type</span><span data-only="ar">النوع</span></th><th><span data-only="fr">Exemple de situation</span><span data-only="ar">مثال</span></th><th><span data-only="fr">Ce que le correcteur attend</span><span data-only="ar">شنو كيتسنى المصحح</span></th></tr></thead>
+        <tbody>
+          <tr><td><span data-only="fr">Inviter, organiser</span><span data-only="ar">الدعوة والتنظيم</span></td><td class="fr">fête, pique-nique, sortie, nettoyage du quartier</td><td><span data-only="fr">Date, heure, lieu, programme, ce qu'il faut apporter, demande de confirmation.</span><span data-only="ar">التاريخ، الساعة، المكان، البرنامج، شنو خاص يجيبو، وطلب التأكيد.</span></td></tr>
+          <tr><td><span data-only="fr">Conseiller, recommander</span><span data-only="ar">النصيحة والتوصية</span></td><td class="fr">entretien d'embauche, restaurant, exposition, voyage</td><td><span data-only="fr">Des conseils concrets et classés, avec une raison pour chacun.</span><span data-only="ar">نصائح واضحة ومرتبة، مع سبب لكل وحدة.</span></td></tr>
+          <tr><td><span data-only="fr">Raconter, décrire</span><span data-only="ar">الحكي والوصف</span></td><td class="fr">nouveau logement, réussite à un examen, sortie, voyage</td><td><span data-only="fr">Passé composé et imparfait bien utilisés, détails précis, sentiments.</span><span data-only="ar">استعمال صحيح لـ passé composé و imparfait، تفاصيل دقيقة، والإحساس.</span></td></tr>
+          <tr><td><span data-only="fr">Demander, annoncer</span><span data-only="ar">الطلب والإعلان</span></td><td class="fr">colocataire, achat d'occasion, changement d'horaire</td><td><span data-only="fr">Questions claires, informations utiles (prix, état, disponibilités), politesse.</span><span data-only="ar">أسئلة واضحة، معلومات مفيدة (الثمن، الحالة، الأوقات)، والأدب.</span></td></tr>
+          <tr><td><span data-only="fr">Signaler un problème, réclamer</span><span data-only="ar">التبليغ والشكاية</span></td><td class="fr">porte cassée, colis abîmé, objet perdu</td><td><span data-only="fr">Registre formel, faits datés, conséquences, solution demandée, ton courtois même si vous êtes mécontent.</span><span data-only="ar">مستوى رسمي، وقائع بالتاريخ، النتائج، الحل المطلوب، ونبرة مؤدبة واخا تكون مقلق.</span></td></tr>
+          <tr><td><span data-only="fr">Débat de société (tâche 3)</span><span data-only="ar">نقاش مجتمعي (المهمة 3)</span></td><td class="fr">télétravail, écrans, achats en ligne, ville ou campagne, devoirs, alimentation</td><td><span data-only="fr">Une synthèse neutre, puis un avis nuancé avec un exemple personnel.</span><span data-only="ar">ملخص محايد، ومن بعد رأي متوازن مع مثال شخصي.</span></td></tr>
+        </tbody>
+      </table>
+
+      <h2 id="m-expr" style="margin-top:28px"><span data-only="fr">Expressions utiles par fonction</span><span data-only="ar">عبارات مفيدة حسب الهدف</span></h2>
+      <p data-only="fr">Apprenez deux ou trois formules par fonction, pas plus. Mieux vaut une phrase simple et juste qu'une formule compliquée mal placée.</p>
+      <p data-only="ar">حفظ جوج ولا ثلاثة عبارات لكل هدف، ماشي كثر. جملة بسيطة وصحيحة حسن من عبارة معقدة فبلاصة غالطة.</p>
+      <div class="cols2">
+        <div>
+          <h3><span data-only="fr">Commencer un message</span><span data-only="ar">بداية الرسالة</span></h3>
+          <ul class="phr fr"><li>Ça fait longtemps ! J'espère que tout va bien pour toi.</li><li>Je te donne de mes nouvelles, car…</li><li>Je me permets de vous écrire concernant…</li><li>Suite à notre conversation de mardi, …</li></ul>
+          <h3><span data-only="fr">Inviter, proposer</span><span data-only="ar">الدعوة والاقتراح</span></h3>
+          <ul class="phr fr"><li>Ça te dirait de venir avec nous samedi ?</li><li>Je serais très content que tu te joignes à nous.</li><li>Rendez-vous à 14 h devant l'entrée principale.</li><li>Peux-tu me confirmer ta présence d'ici jeudi ?</li></ul>
+          <h3><span data-only="fr">Conseiller</span><span data-only="ar">النصيحة</span></h3>
+          <ul class="phr fr"><li>À ta place, je commencerais par…</li><li>Ce qui m'a le plus aidé, c'est de…</li><li>Évite surtout de…, sinon…</li><li>N'hésite pas à…</li></ul>
+          <h3><span data-only="fr">Demander poliment</span><span data-only="ar">الطلب بأدب</span></h3>
+          <ul class="phr fr"><li>Pourriez-vous m'indiquer si… ?</li><li>Serait-il possible de… ?</li><li>Je vous serais reconnaissant de bien vouloir…</li><li>Je reste à votre disposition pour tout renseignement.</li></ul>
+        </div>
+        <div>
+          <h3><span data-only="fr">Réclamer sans agressivité</span><span data-only="ar">الشكاية بلا عدوانية</span></h3>
+          <ul class="phr fr"><li>J'ai constaté que…</li><li>Malgré mes deux appels, la situation n'a pas changé.</li><li>Je souhaiterais donc obtenir un remboursement / un échange.</li><li>Je compte sur votre compréhension.</li></ul>
+          <h3><span data-only="fr">Raconter et donner ses impressions</span><span data-only="ar">الحكي والانطباع</span></h3>
+          <ul class="phr fr"><li>Tout a commencé quand…</li><li>Au bout d'une heure, …</li><li>J'ai été agréablement surpris par…</li><li>Si c'était à refaire, je…</li></ul>
+          <h3><span data-only="fr">Présenter deux avis (tâche 3)</span><span data-only="ar">تقديم رأيين (المهمة 3)</span></h3>
+          <ul class="phr fr"><li>Ce sujet ne fait pas l'unanimité.</li><li>X y voit… tandis que Y craint que…</li><li>Si X met en avant…, Y insiste plutôt sur…</li></ul>
+          <h3><span data-only="fr">Nuancer et conclure</span><span data-only="ar">التحفظ والختام</span></h3>
+          <ul class="phr fr"><li>Il faut toutefois reconnaître que…</li><li>Tout dépend de…</li><li>La meilleure solution serait peut-être de…</li><li>En définitive, je reste convaincu que…</li></ul>
+        </div>
+      </div>
+
+      <h2 id="m-erreurs" style="margin-top:28px"><span data-only="fr">Les erreurs qui coûtent cher</span><span data-only="ar">الأخطاء اللي كتخسرك بزاف</span></h2>
+      <ol class="steps" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+        <li><span data-only="fr">Oublier une partie de la consigne : si on vous demande date, lieu et programme, il faut les trois.</span><span data-only="ar">تنسى جزء من المطلوب: إلا طلبو التاريخ والمكان والبرنامج، خاصك تعطي الثلاثة.</span></li>
+        <li><span data-only="fr">Sortir des limites de mots, même de quelques mots.</span><span data-only="ar">تخرج على عدد الكلمات المطلوب، حتى بشوية.</span></li>
+        <li><span data-only="fr">Mélanger « tu » et « vous » dans le même message.</span><span data-only="ar">تخلط بين « tu » و« vous » فنفس الرسالة.</span></li>
+        <li><span data-only="fr">Recopier les phrases des documents de la tâche 3 au lieu de les reformuler.</span><span data-only="ar">تنقل الجمل من وثائق المهمة 3 بلاصة ما تعاود صياغتها.</span></li>
+        <li><span data-only="fr">Donner son avis dans la première partie de la tâche 3.</span><span data-only="ar">تعطي رأيك فالجزء الأول من المهمة 3.</span></li>
+        <li><span data-only="fr">Apprendre un texte par cœur et le placer partout : le correcteur repère vite un texte hors sujet.</span><span data-only="ar">تحفظ نص وتحطو فأي موضوع: المصحح كيعرف دغيا النص اللي خارج على الموضوع.</span></li>
+      </ol>
 
       <h2 id="m-relire" style="margin-top:28px"><span data-only="fr">Se relire en trois passages</span><span data-only="ar">المراجعة على ثلاث مرات</span></h2>
       <ol class="steps" style="grid-template-columns:repeat(3,minmax(0,1fr))">
@@ -184,6 +248,76 @@
         <li><span data-only="fr">Les verbes : temps, terminaisons, accords sujet-verbe et participes passés.</span><span data-only="ar">الأفعال: الأزمنة، النهايات، التطابق.</span></li>
         <li><span data-only="fr">Les détails : accents, homophones (a/à, ou/où), ponctuation, majuscules, nombre de mots.</span><span data-only="ar">التفاصيل: العلامات، الكلمات المتشابهة، الترقيم، الحروف الكبيرة، عدد الكلمات.</span></li>
       </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ POURQUOI L'ÉCRIT ============ -->
+<section id="v-pourquoi" class="view hidden">
+  <div class="band">
+    <div class="wrap">
+      <h1><span data-only="fr">Pourquoi l'écrit compte autant aujourd'hui</span><span data-only="ar">علاش ولات الكتابة بالفرنسية مهمة بزاف دابا</span></h1>
+      <p data-only="fr">Pendant des années, beaucoup de travailleurs temporaires au Québec ont misé sur le PEQ. Pour eux, il fallait surtout un bon oral. Cette porte est fermée. Les deux voies qui restent, le PSTQ du Québec et Entrée express au fédéral, regardent aussi votre français écrit, et elles le transforment en points.</p>
+      <p data-only="ar">لسنين، بزاف ديال العمال المؤقتين فكيبيك كانو كيعولو على PEQ، وكان كيكفيهم مستوى مزيان فالشفوي. هاد الباب تسد. الطريقين اللي بقاو، PSTQ ديال كيبيك وEntrée express الفيدرالي، بجوج كيشوفو حتى الكتابة ديالك، وكيحولوها لنقط.</p>
+      <p data-only="fr">Ce site est né de cette situation : un membre de notre équipe, qui passait par le PEQ, doit maintenant passer l'expression écrite du TCF comme tout le monde.</p>
+      <p data-only="ar">هاد الموقع تولد من هاد الوضعية بالضبط: واحد من الفريق ديالنا كان غادي يدوز بـ PEQ، ودابا خاصو يدوز التعبير الكتابي ديال TCF بحالو بحال الناس.</p>
+      <p class="tag warn" style="display:inline-block"><span data-only="fr">Dernière vérification : 13 décembre 2026. Les règles changent souvent, vérifiez toujours sur les sites officiels.</span><span data-only="ar">آخر تحقق: 13 دجنبر 2026. القوانين كتبدل بزاف، تأكد ديما من المواقع الرسمية.</span></p>
+
+      <h2 style="margin-top:32px"><span data-only="fr">Ce qui s'est passé avec le PEQ</span><span data-only="ar">شنو وقع مع PEQ</span></h2>
+      <p data-only="fr">Le volet « Travailleurs étrangers temporaires » du PEQ exigeait un niveau 7 à l'oral, sans niveau minimum à l'écrit. Le volet « Diplômés du Québec », lui, demandait déjà un niveau 5 à l'écrit.</p>
+      <p data-only="ar">فرع « العمال الأجانب المؤقتين » ديال PEQ كان كيطلب المستوى 7 فالشفوي، بلا حتى شرط فالكتابة. أما فرع « خريجي كيبيك » فكان كيطلب من قبل المستوى 5 فالكتابة.</p>
+      <ol class="steps" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+        <li><b class="fr" style="display:block">19 / 11 / 2025</b><span data-only="fr">Fin du PEQ : plus aucune demande acceptée.</span><span data-only="ar">نهاية PEQ: ما بقاوش كيقبلو حتى طلب.</span></li>
+        <li><b class="fr" style="display:block">02 / 07 – 31 / 10 / 2026</b><span data-only="fr">Réouverture temporaire pour les personnes déjà admissibles en novembre 2025.</span><span data-only="ar">فتح مؤقت للناس اللي كانو مؤهلين فنونبر 2025.</span></li>
+        <li><b class="fr" style="display:block">10 / 12 / 2026</b><span data-only="fr">Le gouvernement annonce qu'il n'y aura pas de deuxième période de réception.</span><span data-only="ar">الحكومة كتعلن أنه ما غاديش تكون مرحلة ثانية لاستقبال الطلبات.</span></li>
+      </ol>
+      <p style="margin-top:14px" data-only="fr">Pour s'installer au Québec de façon permanente, la voie principale devient donc Arrima et le PSTQ.</p>
+      <p style="margin-top:14px" data-only="ar">إذن باش تستقر فكيبيك بصفة دائمة، الطريق الأساسي ولا هو Arrima وPSTQ.</p>
+
+      <h2 style="margin-top:32px"><span data-only="fr">PSTQ : l'écrit est une condition, et des points</span><span data-only="ar">PSTQ: الكتابة شرط، وفيها النقط</span></h2>
+      <table class="mtab stack">
+        <thead><tr><th><span data-only="fr">Volet</span><span data-only="ar">الفرع</span></th><th><span data-only="fr">Oral minimum</span><span data-only="ar">أدنى مستوى فالشفوي</span></th><th><span data-only="fr">Écrit minimum</span><span data-only="ar">أدنى مستوى فالكتابة</span></th></tr></thead>
+        <tbody>
+          <tr><td><span data-only="fr">1 – Haute qualification et compétences spécialisées</span><span data-only="ar">1 – الكفاءات العالية والمتخصصة</span></td><td>7</td><td>5</td></tr>
+          <tr><td><span data-only="fr">2 – Compétences intermédiaires et manuelles</span><span data-only="ar">2 – الكفاءات المتوسطة واليدوية</span></td><td>5</td><td>–</td></tr>
+          <tr><td><span data-only="fr">3 – Professions réglementées, FEER 0, 1 ou 2</span><span data-only="ar">3 – المهن المنظمة، FEER 0 و1 و2</span></td><td>7</td><td>5</td></tr>
+          <tr><td><span data-only="fr">3 – Professions réglementées, FEER 3, 4 ou 5</span><span data-only="ar">3 – المهن المنظمة، FEER 3 و4 و5</span></td><td>5</td><td>–</td></tr>
+        </tbody>
+      </table>
+      <p data-only="fr">Niveaux de l'Échelle québécoise. Le conjoint qui accompagne doit avoir au moins le niveau 4 à l'oral.</p>
+      <p data-only="ar">المستويات حسب السلم الكيبيكي. الزوج أو الزوجة المرافقة خاصهم على الأقل المستوى 4 فالشفوي.</p>
+      <p data-only="fr">Même quand l'écrit n'est pas obligatoire, il rapporte des points dans Arrima. La production écrite compte autant que l'oral : jusqu'à 50 points pour vous (40 si vous avez un conjoint).</p>
+      <p data-only="ar">حتى ملي الكتابة ماشي شرط، كتعطيك النقط فـ Arrima. التعبير الكتابي عندو نفس الوزن ديال الشفوي: حتى 50 نقطة ليك (40 إلا كان معاك الزوج).</p>
+      <table class="mtab stack" style="max-width:640px">
+        <thead><tr><th><span data-only="fr">Niveau en production écrite</span><span data-only="ar">المستوى فالتعبير الكتابي</span></th><th><span data-only="fr">Seul</span><span data-only="ar">بوحدك</span></th><th><span data-only="fr">Avec conjoint</span><span data-only="ar">مع الزوج</span></th></tr></thead>
+        <tbody><tr><td><span dir="ltr">1 – 4</span></td><td>0</td><td>0</td></tr><tr><td><span dir="ltr">5 – 6</span></td><td>38</td><td>30</td></tr><tr><td><span dir="ltr">7 – 8</span></td><td>44</td><td>35</td></tr><tr><td><span dir="ltr">9 – 12</span></td><td>50</td><td>40</td></tr></tbody>
+      </table>
+      <p data-only="fr">Passer du niveau 5 au niveau 9 à l'écrit vaut donc 12 points. Le français écrit du conjoint peut aussi rapporter jusqu'à 10 points.</p>
+      <p data-only="ar">يعني الانتقال من المستوى 5 للمستوى 9 فالكتابة كيزيدك 12 نقطة. والكتابة ديال الزوج حتى هي تقدر تعطي حتى 10 نقط.</p>
+
+      <h2 style="margin-top:32px"><span data-only="fr">Entrée express : le seuil NCLC 7 dans les quatre compétences</span><span data-only="ar">Entrée express: عتبة NCLC 7 فالكفاءات الأربعة</span></h2>
+      <p data-only="fr">Au fédéral, un français de niveau NCLC 7 ou plus dans les quatre compétences (écouter, lire, parler, écrire) donne des points supplémentaires : 50 points si vous avez aussi au moins CLB 5 en anglais partout, 25 points sinon. Une seule note à 6, par exemple à l'écrit, et ce bonus disparaît.</p>
+      <p data-only="ar">على المستوى الفيدرالي، مستوى NCLC 7 أو كثر فالكفاءات الأربعة (الاستماع، القراءة، الشفوي، الكتابة) كيعطيك نقط إضافية: 50 نقطة إلا كان عندك حتى CLB 5 فالإنجليزية فكلشي، و25 نقطة إلا ما كانش. نقطة وحدة فـ 6، مثلا فالكتابة، وكيضيع هاد البونوس كامل.</p>
+      <p data-only="fr">Ce même niveau ouvre les tirages réservés aux francophones. Le 25 novembre 2026, par exemple, 6 000 personnes ont été invitées avec un score minimum de 401, alors que les tirages « Expérience canadienne » de 2026 tournaient autour de 515.</p>
+      <p data-only="ar">ونفس المستوى كيفتح ليك السحوبات الخاصة بالفرنكوفونيين. مثلا فـ 25 نونبر 2026 تعرضو 6000 شخص بأدنى نقطة 401، فالوقت اللي سحوبات « التجربة الكندية » فـ 2026 كانت دايرة فـ 515.</p>
+      <p class="panel" style="border-color:var(--warn)"><span data-only="fr">Attention : Entrée express est réservée aux personnes qui ont l'intention de vivre hors du Québec. Si vous voulez rester au Québec, c'est le PSTQ.</span><span data-only="ar">رد البال: Entrée express غير للناس اللي ناويين يسكنو برا كيبيك. إلا بغيتي تبقى فكيبيك، الطريق هو PSTQ.</span></p>
+
+      <h2 style="margin-top:32px"><span data-only="fr">Un seul test peut servir aux deux</span><span data-only="ar">امتحان واحد يقدر ينفعك فجوج</span></h2>
+      <p data-only="fr">Le TCF Canada est accepté par le Québec pour le PSTQ et par IRCC pour Entrée express. Le TCF Québec, lui, ne sert qu'aux programmes du Québec. Dans les deux cas, vos résultats doivent dater de moins de deux ans au moment de la demande.</p>
+      <p data-only="ar">TCF Canada مقبول عند كيبيك فـ PSTQ وعند IRCC فـ Entrée express. أما TCF Québec فكينفع غير فبرامج كيبيك. وفالحالتين، النتائج خاصها تكون أقل من عامين ملي تقدم الطلب.</p>
+      <div class="row" style="margin-top:8px"><a class="btn" href="#ecrire" data-i18n="hero.cta1"></a><a class="btn ghost" href="#clavier" data-i18n="nav.clavier"></a></div>
+
+      <h2 style="margin-top:36px"><span data-only="fr">Sources</span><span data-only="ar">المصادر</span></h2>
+      <ul class="small">
+        <li><a href="https://www.quebec.ca/immigration/permanente/travailleurs-qualifies/programme-selection-travailleurs-qualifies/exigences" target="_blank" rel="noopener">Québec.ca – PSTQ, exigences par volet</a></li>
+        <li><a href="https://www.quebec.ca/immigration/permanente/travailleurs-qualifies/programme-selection-travailleurs-qualifies/exigences/connaissance-francais" target="_blank" rel="noopener">Québec.ca – PSTQ, démontrer sa connaissance du français</a></li>
+        <li><a href="https://cdn-contenu.quebec.ca/cdn-contenu/immigration/publications/fr/Pointage_criteres.pdf" target="_blank" rel="noopener">Québec.ca – Pointage des critères d'invitation (PDF)</a></li>
+        <li><a href="https://www.quebec.ca/nouvelles/actualites/details/informations-sur-le-programme-de-lexperience-quebecoise-et-le-depot-du-plan-dimmigration-2027" target="_blank" rel="noopener">Québec.ca – Annonce du 10 décembre 2026 sur le PEQ</a></li>
+        <li><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/permit/temporary/eligibility/francophone-immigration-express-entry.html" target="_blank" rel="noopener">Canada.ca – Express Entry for French-speaking skilled workers</a></li>
+        <li><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-requirements/language-testing.html" target="_blank" rel="noopener">Canada.ca – Language test results (Express Entry)</a></li>
+      </ul>
+      <p class="small mute" data-only="fr">Information générale seulement. Nous ne sommes pas conseillers en immigration : pour votre dossier, référez-vous aux sites officiels ou à un consultant réglementé.</p>
+      <p class="small mute" data-only="ar">معلومات عامة فقط. حنا ماشي مستشارين فالهجرة: فالملف ديالك رجع للمواقع الرسمية أو لمستشار معتمد.</p>
     </div>
   </div>
 </section>
@@ -206,6 +340,7 @@
 <script src="config.js"></script>
 <script src="data/i18n.js"></script>
 <script src="data/sujets.js"></script>
+<script src="data/sujets-plus.js"></script>
 <script src="data/grammaire.js"></script>
 <script src="data/clavier.js"></script>
 <script src="assets/app.js"></script>

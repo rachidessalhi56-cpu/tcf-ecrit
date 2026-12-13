@@ -190,6 +190,12 @@ function resumeBox(root, ses, mode) {
   root.querySelector("#ab").onclick = () => { setSession(null); show(mode); };
 }
 
+/* regroupe les sujets d'une tâche par catégorie (types de sujets fréquents) */
+function groups(list) {
+  const m = new Map(); list.forEach(s => { const c = window.CATS && CATS[s.cat] ? s.cat : ""; if (!m.has(c)) m.set(c, []); m.get(c).push(s); });
+  return [...m.entries()];
+}
+
 function setupTache(root) {
   const want = A.next || {}; A.next = null;
   let n = want.tache || A.get("lastTache", 1), sid = null;
@@ -202,10 +208,10 @@ function setupTache(root) {
       <div class="setup">
         <div class="panel">
           <div class="field"><span>${esc(t("ec.sujet"))}</span>
-            <div class="row"><select id="sj" style="flex:1" class="fr">${list.map(s => `<option value="${s.id}" ${s.id === sid ? "selected" : ""}>${esc(s.consigne.slice(0, 70))}…</option>`).join("")}</select>
+            <div class="row"><select id="sj" style="flex:1">${groups(list).map(([c, l]) => `<optgroup label="${esc(c ? A.L(CATS[c]) : "")}">${l.map(s => `<option value="${s.id}" ${s.id === sid ? "selected" : ""}>${esc(s.consigne.slice(0, 70))}…</option>`).join("")}</optgroup>`).join("")}</select>
             <button class="btn ghost" type="button" id="rnd">${esc(t("ec.aleatoire"))}</button></div></div>
           <div id="prev">${consigneHTML(sujet(sid))}</div>
-          <p class="small mute fr">${T.min} – ${T.max} ${esc(t("ec.mots"))}</p>
+          <p class="small mute"><span dir="ltr">${T.min} – ${T.max}</span> ${esc(t("ec.mots"))}${A.lang === "ar" ? "،" : ","} ${list.length} ${esc(t("ec.nbSujets"))}</p>
         </div>
         <div class="panel">
           <label class="field"><span>${esc(t("ec.duree"))}</span><input type="number" id="dur" min="1" max="90" value="${T.time}"></label>

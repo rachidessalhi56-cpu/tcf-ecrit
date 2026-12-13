@@ -39,8 +39,9 @@
 
 ## كيفاش تزيد مواضيع جديدة
 
-حل `data/sujets.js` (على GitHub كليكي على الملف ومن بعد على القلم ✏️). كوبي بلوك `{ id: ..., tache: ..., consigne: ..., modele: ... },` كامل، لصقو تحتو، وبدل:
+حل `data/sujets.js` ولا `data/sujets-plus.js` (على GitHub كليكي على الملف ومن بعد على القلم ✏️). كوبي بلوك `{ id: ..., tache: ..., consigne: ..., modele: ... },` كامل، لصقو تحتو، وبدل:
 - `id`: سمية جديدة بلا مسافات (مثلا `t1-demenagement`)
+- `cat`: نوع الموضوع (invitation، conseil، experience، demande، probleme، avis، travail، societe، education، environnement، numerique)
 - `tache`: 1 أو 2 أو 3
 - `consigne` و `modele`: النص. باش ترجع للسطر فالنموذج كتب `\n`
 - للمهمة 3 زيد `doc1` و `doc2`

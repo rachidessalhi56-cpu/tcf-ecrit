@@ -212,3 +212,6 @@ summary{cursor:pointer;font-weight:600;min-height:28px}
 html[lang=fr] [data-only=ar],html[lang=ar] [data-only=fr]{display:none!important}
 .typing #tx{white-space:pre-wrap}
 @media(max-width:860px){.levels{display:flex;overflow-x:auto;gap:8px;padding-bottom:6px}.levels li{flex:none;width:230px}}
+
+.alert{background:light-dark(#fff4d6,#2a2410);padding-block:18px}
+.alert p{font-weight:500}

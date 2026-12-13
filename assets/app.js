@@ -45,7 +45,7 @@ document.getElementById("langBtn").addEventListener("click", () => {
 
 /* ---- navigation (#accueil, #ecrire, #examen…) ---- */
 App.views = {};
-const NAMES = ["accueil", "ecrire", "examen", "grammaire", "clavier", "methode", "progres"];
+const NAMES = ["accueil", "pourquoi", "ecrire", "examen", "grammaire", "clavier", "methode", "progres"];
 App.route = () => {
   let n = (location.hash || "").slice(1); if (!NAMES.includes(n)) n = "accueil";
   if (App.current && App.current !== n) { const old = App.views[App.current]; if (old && old.hide) old.hide(); }
